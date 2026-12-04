@@ -13,4 +13,6 @@ The figure draws Add & Norm after each sublayer, which is the paper's order. The
 | 3.2 Attention | [One attention head](<../Module 3/One Attention Head.md>), [Multi-head attention](<../Module 3/Multi-Head Attention.md>) |
 | 3.3 Position-wise Feed-Forward Networks | [The feed-forward network](<Feed-Forward.md>) |
 | 3.1 Encoder and Decoder Stacks | [Residuals and layer norm](<Residuals and Layer Norm.md>), [One block, then a stack](<One Block.md>) |
-| 5 Training | [Training and inference](<../Module 1/Fundamentals/Training vs Inference.md>). This course does not cover the training setup. |
+| 5 Training | [The loss](<../Module 5/The Loss.md>), [Gradients](<../Module 5/Gradients.md>), [One update](<../Module 5/One Update.md>). The paper's training setup (datasets, schedules, and hardware) stays outside this course. |
+
+Next: [The loss](<../Module 5/The Loss.md>)

@@ -17,6 +17,6 @@ The adjustment needs the backward pass. Backpropagation computes how each weight
 
 Inference is the forward box alone. The weights stay as training left them.
 
-This course stays on the forward pass. A full training run adds a loss function, gradients, and an optimizer on top of the same computation.
+Modules 1 to 4 stay on the forward pass. A training step adds a loss, a gradient, and an optimizer on top of the same computation. [Module 5](<../../Module 5/The Loss.md>) works that step on the five-word logits from Module 2.
 
 Next: [Vectors and the dot product](<../Linear Algebra Basics/Vectors and the Dot Product.md>)

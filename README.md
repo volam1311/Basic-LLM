@@ -1,6 +1,6 @@
 # Basic LLM
 
-How a transformer turns text into the next word. Four modules, in order: text becomes vectors, a last token becomes a probability, attention reads the whole prefix, and a full block generates text. The notes follow the forward pass. They do not train a model.
+How a transformer turns text into the next word. Modules 1 to 4 follow the forward pass: text becomes vectors, a last token becomes a probability, attention reads the whole prefix, and a full block generates text. Module 5 measures the loss and takes one step that changes the weights.
 
 The running example, introduced in Module 2, is `the big cat sat on the big ___`.
 
@@ -41,3 +41,11 @@ pip install -r requirements.txt
 - [One block, then a stack](Module%204/One%20Block.md)
 - [Generation](Module%204/Generation.md)
 - [Paper map](Module%204/Paper%20Map.md)
+
+## Module 5 — Training and inference
+
+- [The loss](Module%205/The%20Loss.md)
+- [Gradients](Module%205/Gradients.md)
+- [One update](Module%205/One%20Update.md)
+- [Teacher forcing](Module%205/Teacher%20Forcing.md)
+- [Inference](Module%205/Inference.md)

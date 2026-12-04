@@ -1,5 +1,5 @@
 site_name: Basic LLM
-site_description: How a transformer turns text into the next word, one stage of the forward pass at a time.
+site_description: How a transformer turns text into the next word, from the forward pass through one training step.
 site_url: https://volam1311.github.io/Basic-LLM/
 repo_url: https://github.com/volam1311/Basic-LLM
 repo_name: volam1311/Basic-LLM
@@ -91,3 +91,9 @@ nav:
       - One block, then a stack: Module 4/One Block.md
       - Generation: Module 4/Generation.md
       - Paper map: Module 4/Paper Map.md
+  - "5 · Training":
+      - The loss: Module 5/The Loss.md
+      - Gradients: Module 5/Gradients.md
+      - One update: Module 5/One Update.md
+      - Teacher forcing: Module 5/Teacher Forcing.md
+      - Inference: Module 5/Inference.md
